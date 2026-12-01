@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-01",
+  "source_digest": "30_Updates/2026-12-01 AI Embodied Intelligence Update.md",
+  "published_items": [
+    "ATLAS Agentic Harness for Whole-Body Intelligence from Human Video.md",
+    "AWAM-0 Agentic World Action Model for Embodied Intelligence.md",
+    "Robo-EMG A Teleoperator EMG Dataset for Learning Robot Manipulation Policies.md",
+    "AIRoA MoMa A Fleet-Scale Platform for Mobile-Manipulation Data Collection, Conve.md",
+    "Eq.Bot Model-Agnostic Canonicalization for Equivariant Robotic Manipulation.md",
+    "Flow2Act Learning to Act through Geometrically Grounded Motion Anticipation.md",
+    "PhysiOmniDuplex-Bench A Benchmark for Embodied Interactive Agents in Real-World.md",
+    "QuadArm-VLA Shaping Vision-Language-Action Systems for General Quadrupedal Whole.md",
+    "Agentic Robotics A Functional Perspective.md",
+    "FreeAct Demonstration-Free Robot Adaptation via Action-Grounded Generated Videos.md",
+    "Parameter-Efficient Multi-Task Reinforcement Learning for Vision-Language-Action.md",
+    "SimVLA 2.0 Instruction-Conditioned Control without Language Pretraining.md",
+    "Demo2Skill Equipping Robo-Use Agents with Dexterous Skills through Demonstration.md",
+    "GenVLA Execution-Conditioned Parameter Generation for Vision-Language-Action Pol.md",
+    "Pixel Code Policy Discovering Simple Visuomotor Programs from Demonstrations.md",
+    "Rewarding Success as Risk Auditing an Evaluator Revision in an Embodied VLA Safe.md",
+    "PruneCheck Closed-Loop Selection for Safe Pruning of Vision-Language-Action Poli.md",
+    "Planning as Likelihood Evaluation A Score-Based Theory of Joint-Embedding World.md",
+    "Self-Improving Embodied Agents Making the Leap from Virtual to Real Worlds.md",
+    "Unlocking Hidden Skills of Generalist Robot Policies by Steering Them in the Rig.md",
+    "WorldAug Augmenting Robot Demonstrations through Physical-World Randomization an.md",
+    "An Empirical Study of Data-Loading Bottlenecks (and Non-Bottlenecks) in Robotic.md",
+    "DFM-WAM Discrete Flow Matching World-Action Models from Pretraining to Post-Trai.md",
+    "Sight Anchoring Execution Intent in Robotic Policies.md"
+  ],
+  "published_item_count": 24
+}
