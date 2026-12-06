@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-06",
+  "source_digest": "30_Updates/2026-12-06 AI Embodied Intelligence Update.md",
+  "published_items": [
+    "BAIR at CoRL 2026.md",
+    "BAIR at NeurIPS 2026.md",
+    "Agentic Data Curation Coding Agents Can Train Policies to Privileged-Code Succes.md",
+    "Thor2 Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors.md",
+    "CrossWAM Imagine, Execute, Refine for Zero-Shot Cross-Embodiment Manipulation.md",
+    "Think Less, Act Better Adaptive Reasoning for Vision-Language-Action Models.md",
+    "SageVLA-A2 Zero-Shot Instruction Following with Unified Autoregressive Reasoning.md",
+    "DemoPrior Learning a One-Shot Demo-to-Action Policy for Unseen Robot Tasks.md",
+    "Next-WAM Any-to-any World Action Model for Robotic Manipulation.md",
+    "StriPE A Phase-Aware Two-Stage Training Framework for Effective and Efficient Ro.md",
+    "JPT-Pruner Joint Patch-Token Pruning for Vision-Language-Action Models.md",
+    "Agentic Policies A Tutorial.md",
+    "S$ 2$Mem From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action.md",
+    "Fast-RUA Post-Training a Real-Time Robot-Use Agent.md",
+    "Learning Task Completion Unified Training for VLA and Egocentric Video.md",
+    "What Transfers to Action Linking VLM Capabilities to VLA Performance.md",
+    "When Does a Small VLA Pay Off A Controlled Study of SmolVLA and Diffusion Policy.md",
+    "CARE-VLA Context-Aware Retrieval of Execution Experience for Agentic VLA Plannin.md",
+    "Aligning Imagination to Action Self-Imagination Post-Training for World Action M.md",
+    "PEACH Grasping Fast, Accelerating Objects with a VLA and High-Speed Vision.md",
+    "LoopEngine Recursive Self-Improvement of Generalist Robot Policies from Deployme.md",
+    "Beyond Motion Execution Benchmarking Embodied Agents on Wet-Lab Operations and P.md",
+    "What Should an Embodied Policy Model Remember Learning Policy-Sufficient Memory.md",
+    "Fantastic ML Discoveries and Where to Find Them.md"
+  ],
+  "published_item_count": 24
+}
