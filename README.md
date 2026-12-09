@@ -14,6 +14,7 @@ Each digest, its explicitly referenced detail notes, and the allowlisted automat
 
 ## Daily updates
 
+- [2026-12-09](daily/2026-12-09/index.md)
 - [2026-12-07](daily/2026-12-07/index.md)
 - [2026-12-06](daily/2026-12-06/index.md)
 - [2026-12-01](daily/2026-12-01/index.md)

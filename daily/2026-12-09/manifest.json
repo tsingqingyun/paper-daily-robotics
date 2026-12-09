@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-09",
+  "source_digest": "30_Updates/2026-12-09 AI Embodied Intelligence Update.md",
+  "published_items": [
+    "Humanoid World A Comprehensive Benchmark for Humanoid Loco-Manipulation from Sim.md",
+    "AnyWM One World Model Reads Any VLA's Trajectory to Anticipate Hidden Motion.md",
+    "SpaVLA From Explicit 3D Spatial Understanding to Robotic Manipulation.md",
+    "VM-VLA Viewpoint-Robust Monocular Vision-Language-Action Model via Multi-View Re.md",
+    "End-Edge-Cloud Split Computing for LLMs, VLMs, VLAs, and Agentic AI Systems, Orc.md",
+    "RoboWorld100 Learning and Evaluating Robot World Models from Diverse Play.md",
+    "ReEmbody Cross-Embodiment Robot Learning via Zero-Shot Data Transfer.md",
+    "RoboDeliberator Benchmarking Agentic Cognitive Capabilities in Interactive Embod.md",
+    "DiscoFlow Disentangled Component Flow Matching with Relational Flow Alignment fo.md",
+    "GEAR-Nav Geometric Energy-Guided Aggregation and Refinement for Vision-Language.md",
+    "OneExo From One Demonstration to Generalizable Humanoid Loco-Manipulation with E.md",
+    "Camera-Agnostic Robot Navigation via Cross-Embodiment Transfer.md",
+    "LinearEWM Linear-Time Action-Conditioned Embodied World Model as Robot Simulator.md",
+    "Patch, Don't Retrain Can LLM Agents Program the Weights of a Complex Robot Polic.md",
+    "Behavior-Aligned Embodied Visual Restoration for Vision-Language-Action Models i.md",
+    "AnyContrast Representing Anything with General-Purpose Contrastive Supervision.md",
+    "W-MoE Predictive World-Model-Grounded Routing for Residual Flow Skill Experts.md",
+    "ELLSA-Bench Towards Omnimodal Benchmarking of Closed-Loop Human-Scene-Robot Inte.md",
+    "EMBODY From Egocentric Human Demonstrations to Whole-Body Humanoid Loco-Manipula.md",
+    "RoboCodeVerse Scaling Sim-Verified Articulated Assets as Code for Robot Manipula.md",
+    "Code as DAgger Teaching Robot Policies to Recover through Agentic Coding.md",
+    "From Hesitation to Decision Guiding Robotic Actions through Introspective Attent.md",
+    "SURA A Modular and Reconfigurable Architecture for Heterogeneous Surface and Und.md",
+    "KPE-AC Kinetic Path Energy for Adaptive Chunking in Vision-Language-Action Model.md"
+  ],
+  "published_item_count": 24
+}
