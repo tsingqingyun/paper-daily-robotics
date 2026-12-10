@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-10",
+  "source_digest": "30_Updates/2026-12-10 AI Embodied Intelligence Update.md",
+  "published_items": [
+    "VAGA Towards Scalable Subtask Supervision for Robot Foundation Models.md",
+    "RoboAct-WorldVLA Reinforcing Action Generation with a Latent Action-Understandin.md",
+    "RoboRAS A Unified Calibration and Domain Randomization System for Zero-Shot Sim-.md",
+    "CoEvoDAgger A Self-Improving Agentic DAgger Framework for Robot Manipulation.md",
+    "PreFlight Agent Review and Inference-Time Guidance for Frozen Vision-Language-Ac.md",
+    "PrototypeBench Real-World Robot Evaluation with Reproducible Scenes, Automated S.md",
+    "PhysGuide Steering Robotic Actions through Active Physical Perception.md",
+    "GraphGit A Robotic Manipulation System with Scene-Graph Memory and Checkable Wor.md",
+    "ProxyPilot Render-Aware Physical Adversarial Patches for Robot Policies.md",
+    "vla-hip Real-Time Vision-Language-Action Inference on an AMD APU with HIP Kernel.md",
+    "Observation-Guided Coordination of Geometry and Local VLA Policies for Long-Hori.md",
+    "Kinex One Self-Improving Agent for Every Robot.md",
+    "Structured Experience Distillation for VLA Self-Improvement.md",
+    "Embodied Veto for Vision-Language-Action Policies Training-Free Runtime Subtask.md",
+    "State-Aware Adaptive Task Synthesis for Goal-Oriented Multimodal Planning.md",
+    "Controlling Robot Behavior at Inference Time Weights-based SAE Steering in Visio.md",
+    "VLA-HIL Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platfo.md",
+    "Knowing Where It Matters Branching Off Demonstrations for On-Policy and Correcti.md",
+    "WorldAA A Unified Framework for World Model Evaluation and Capability Analysis.md",
+    "ActRefiner Spatially Grounded Action Conditioning for Precise Action Following i.md",
+    "PIVOT Policy Improvement via Trust-Region Optimization from Deployment Experienc.md",
+    "Task-Level Compute Energy of Asynchronous VLA Execution A Preregistered Real-Rob.md",
+    "FlashRUA Fast and Safe Robot-Use Agents via Action--Stop Decoupling.md",
+    "MoBridge Learning Transferable Latent Actions for Cross-Embodiment World Modelin.md"
+  ],
+  "published_item_count": 24
+}
