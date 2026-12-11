@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-11",
+  "source_digest": "30_Updates/2026-12-11 AI Embodied Intelligence Update.md",
+  "published_items": [
+    "RoboVerify A Self-Verification Framework for Agentic Robotics.md",
+    "GeoAct Explicit Geometric Action Decoding for Vision-Language-Action Models.md",
+    "FairACT Evaluating Demographic Fairness in Vision-Language-Action Models.md",
+    "Hy-Embodied-Apexio-1.0 Always-On Perceptual Embodied X-agent for Interactive Ope.md",
+    "Dataset as Policy Generalizing Dexterity through Agentic Composition.md",
+    "Gaia-VLA A Geometric Spatial-Adaptive Vision-Language-Action Model.md",
+    "Loss Goes Down, the Robot Picks the Wrong Bowl Embodied Priors Make Coding Agent.md",
+    "Agentic Progress Estimation for Robotic Tasks.md",
+    "ContactFlow A video action conditioning that transfers across embodiments.md",
+    "PRESAGE Predictive RErouting for Safe Action GEneration.md",
+    "RobotArena$ infty$ 360 Open-World Robot Evaluation with Simulation-Native Agenti.md",
+    "Contact-Centric Intelligence for Physical AI Action-Dependent Perception, Embodi.md",
+    "CaP-Safe Benchmarking Adversarial Robustness of Agent-Generated Robot Programs.md",
+    "EdgeWAM An Efficient One-Step World Action Model for Low-Cost Edge Device Manipu.md",
+    "vla-hip Real-Time Vision-Language-Action Inference on an AMD APU with HIP Kernel.md",
+    "Hybrid Episodic-Recurrent Memory-Augmented Vision-Language-Action Models for Lon.md",
+    "RoboMemo Semantic-Guided Online Memory for Long-Horizon Vision-Language-Action P.md",
+    "EXSM A Compiled Physical Self-Model Framework for Embodied Foundation Models.md",
+    "FlashVLA Wiener-Gated Asynchronous Event-VLA for High-Speed, Extreme Low-Light,.md",
+    "A Benchmark for Zero-Shot Temporal Action Detection with Multimodal Large Langua.md",
+    "Steer-S1 Scaling World-Action Models via Steerability Pretraining.md",
+    "World-to-Wrist Task-Conditioned Future Wrist Modeling for Fine-Grained Robot Man.md",
+    "Fast-RUA Post-Training a Real-Time Robot-Use Agent.md",
+    "WorldScape 3.0 Reality-Grounded Agentic World Models for Open-Ended Interaction.md"
+  ],
+  "published_item_count": 24
+}
