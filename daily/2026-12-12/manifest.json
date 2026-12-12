@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-12",
+  "source_digest": "30_Updates/2026-12-12 AI Embodied Intelligence Update.md",
+  "published_items": [
+    "How Far Next Interaction-Guided Adaptive Action Chunking for Vision-Language-Act.md",
+    "LoopROS A Deployable Embodied Recursive Self-Improvement Framework Based on Logi.md",
+    "Visual State-Attention Stagnation for Detecting and Escaping VLA Failures.md",
+    "DoS-VLA Distilling Optimized Safety Policies into Vision-Language-Action Models.md",
+    "Real-Time VLAs with World Model Foresight.md",
+    "MiDiVLA Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Lat.md",
+    "Learn, Then Edit LLM-Agent Weight-Space Programming for Continual VLA Learning.md",
+    "GeoRefiner Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Langu.md",
+    "SAVER Leveraging Successful Demonstrations for Anomaly Diagnosis and Factor-Guid.md",
+    "Interactive Navigation for Open-Vocabulary Object Goals in Cluttered Environment.md",
+    "Edge-Expert VLA Efficient Multi-View Integration for Vision-Language-Action Mode.md",
+    "REUSE REgrasping for USE in Task-Conditioned In-Hand Manipulation.md",
+    "GeoAlign-WAM A 4D World Action Model for Generalizable and Robust Robot Manipula.md",
+    "Learning Latent Skills for Hierarchical World Models.md",
+    "From My Robot to Yours Turning Local Experience into Transferable Robot Skills.md",
+    "Brain-VPA A Unified Eight-Part Cortico-Cerebellar Architecture for Multi-Rate Em.md",
+    "PyRUA-Coder 1.0 Towards a Real-Time Open-World Robot-Use Agent.md",
+    "FocalRoute Where to Focus, What to Preserve for Visual Token Compression in Visi.md",
+    "TouchMeter Grounding Robotic Reward Models in Physical Interaction Events.md",
+    "CodeScaff From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Po.md",
+    "TrackBack Improving Humanoid Motion Executability via Closed-Loop Execution Feed.md",
+    "BodyHarness An Efficient Path Toward General-Purpose Humanoid Autonomy.md",
+    "Showing Its Hand Gradient Inversion Attacks Against Vision-Language-Action Model.md",
+    "FoosBench A Real-Robot Adversarial Benchmark.md"
+  ],
+  "published_item_count": 24
+}
