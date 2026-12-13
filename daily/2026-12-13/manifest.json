@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-13",
+  "source_digest": "30_Updates/2026-12-13 AI Embodied Intelligence Update.md",
+  "published_items": [
+    "CanonMimic A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoi.md",
+    "ReasonGrasp Grounded Vision-Language Reasoning for Constraint-Aware and Multi-St.md",
+    "Spatially-Grounded Lifelong Memory for Safe Task Planning of Embodied Agents.md",
+    "Think Like Doctor Strange Marginalizing over Imagined Futures in Latent World-Ac.md",
+    "CDO Conditioning Deformation Operators for Adaptive Multi-Task Trajectory Genera.md",
+    "Unified-RUA Unifying Multimodal Reasoning and Continuous Trajectory Generation i.md",
+    "Warp Your View, Rethink Your Action Geometry-Predictive VLA for Fine-Grained UAV.md",
+    "SEAL An Auditable Evidence-Bottleneck Pipeline for Surgical Video Question Answe.md",
+    "What to Follow in In-Context Imitation Learning.md",
+    "Preserving Open-Vocabulary Semantics in Binary Head One-Stage Detectors.md",
+    "NeuSOGA2.5D Multi-View Neuro-Symbolic Implicit Geometric Abstraction.md",
+    "Training-Free Agent-Object Interaction Video Generation via Target Grounding and.md",
+    "Code as Pixels Language Model Programs for Better Image Diffusion.md",
+    "DriveVerse Agentic Driving World Modeling for Generation, Simulation and Evaluat.md",
+    "STARFlow Policy Learning Robot Actions with Normalizing Flows.md",
+    "Live Imitation Robot Learning in Minutes.md",
+    "PhysHow Grounding Procedural Knowledge into Physical Experience.md",
+    "PhAIL Real-Robot Policy Benchmarking from First Principles.md",
+    "AssetWeave Closing the Asset-to-Data Loop for Contact-Rich Robot Learning.md",
+    "REVEAL Agentic In-Hand Manipulation for Visual Exploration.md",
+    "BriLL Bridging the Perception Gap in LiDAR Height Maps for Humanoid Locomotion.md",
+    "Asynchronous Sim-Real Co-training for On-Policy Robot Learning with Limited Real.md",
+    "Kinematic Modeling of Bio-Inspired Hybrid Gough-Stewart Manipulator via Deep-Lea.md",
+    "Equations, Not Networks LLM-Written Robot Models for Data-Efficient Control from.md"
+  ],
+  "published_item_count": 24
+}
