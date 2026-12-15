@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-15",
+  "source_digest": "30_Updates/2026-12-15 AI Embodied Intelligence Update.md",
+  "published_items": [
+    "EmbodiChain Generative Simulation and Model Learning for Physical AI.md",
+    "Lento 1.0 Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete I.md",
+    "A Generalist via Latent Actions for Real-World Robot Manipulation.md",
+    "Visual Thought Action Model Grounding Video Foundation Models for Generalizable.md",
+    "Thinker-RSI A Self-Improving Agentic Harness for Humanoid Robot.md",
+    "Rethinking Exploration in Online RL with Diffusion-Based Robot Policies.md",
+    "Beyond Task Success in Language-Conditioned Robotics.md",
+    "PLAMI Efficient Robot Agents for Long-Horizon Manipulation.md",
+    "ArcheOne-3D Grounding Any 3D Object in the Wild.md",
+    "RISC-3D Reconstructing Interactive 3D Scenes from Real-World Captures.md",
+    "ReCaP Resumable Code as Policy with On-Demand LLM Recovery.md",
+    "SLEEVE Robot-Gated Interventions from Critic Value Trends in Reinforcement Learn.md",
+    "MCL-VLA Multiple Choice Driving with Vision-Language-Action Models.md",
+    "Sim-to-Real Policy Repair using Weight-Space Programming.md",
+    "Neural Motion Generator Learning Ordered Multi-Goal Motion without Demonstration.md",
+    "NetVLA Networked Vision-Language-Action Models for Coordinated Multi-Robot Manip.md",
+    "EgoREACH A Real-World Egocentric Dataset of Actions, Camera Trajectories, and 3D.md",
+    "Residual Velocity Steering Adapting Frozen Flow VLAs Beyond Demonstrations.md",
+    "Learning Stable Visual Tokens for Predictive Robot Control.md",
+    "BoCon An Extremely Low-Cost Universal Robot Teleoperation Framework.md",
+    "BAIR at CDC 2026.md",
+    "WorldMemory Unifying Recall and Prediction in World Action Models.md",
+    "$Σ$-0 Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration.md",
+    "Man in the Middle of the Robot Action-in-Transit Attacks on Chunked Remote Visio.md"
+  ],
+  "published_item_count": 24
+}
