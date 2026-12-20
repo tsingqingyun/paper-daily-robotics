@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-20",
+  "source_digest": "30_Updates/2026-12-20 AI Embodied Intelligence Update.md",
+  "published_items": [
+    "Native-RUA Learning to Use Robots Beyond Action Policies.md",
+    "EgoCraft A Recipe for Turning Human Experience into Robot Skills.md",
+    "SOFT-VLA Vision-Language-Action Policy for Proprioception-free Soft Robot Contro.md",
+    "IMA-XR A Modular Architecture for Lifelong-Learning Motion Agents in XR.md",
+    "GrimoDex How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipu.md",
+    "Act, Observe, Evolve Dynamics-Grounded Real2Sim2Real for Adaptive Deformable Man.md",
+    "PhyState From RGB to Physics-Grounded 4D Latent World Models.md",
+    "ATHENA A Task-agnostic Harness for Embodied Navigation Agents.md",
+    "Pelican-Sim 2.0 A Unified World Model Simulator for Open-World Embodied Interact.md",
+    "Flow Policy Optimization with Steerable Editing.md",
+    "Graph2Act-VLA Enhancing Long-Horizon Manipulation with Object-Centric Graph Repr.md",
+    "Spike-guided Distillation Enables Energy-Efficient Multimodal Reasoning.md",
+    "WAMology What Matters in World Action Modeling.md",
+    "Metamorphysics A GPU Physics Engine for Real2Sim2Real Robotics.md",
+    "Some Robots Downstairs Do robots have a place in Sterile Processing.md",
+    "DirectAct Action Experts Can Just Predict the Action Chunk without Denoising.md",
+    "ForceLab A Benchmark for Exploring Force Integration in Contact-Rich Manipulatio.md",
+    "SwiftWAM Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-.md",
+    "MA-BPTT Scaling Multi-Agent Reinforcement Learning with Differentiable World Mod.md",
+    "DualWM Feature-Space Planning and Video Generation from a Single Diffusion Netwo.md",
+    "CrossViewReasoner Spatial Reasoning for Active Perception.md",
+    "Steer, Refine, and Select Adapting Generative Policies for Robot Manipulation vi.md",
+    "MEO-WM Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic P.md",
+    "RoboForcing Streaming Action-Conditioned World Models across Embodiments.md"
+  ],
+  "published_item_count": 24
+}
