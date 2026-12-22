@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-22",
+  "source_digest": "30_Updates/2026-12-22 AI Embodied Intelligence Update.md",
+  "published_items": [
+    "CHARM Benchmarking Capability-to-Harm Generalization in Generalist Robot Policie.md",
+    "Flow-GRO A Conditioned-Source Action Head for Flow-Matching Vision-Language-Acti.md",
+    "Spatial Intelligence Foundations, Architectures, Methodologies, Applications and.md",
+    "CyberStudio From GPU to PPU -- A Software and Infrastructure Architecture for Ph.md",
+    "Towards High-DoF Dexterous Manipulation through VLA Post-Training.md",
+    "HOTICE Whole-Body Humanoid Object Transportation in Cluttered Environments.md",
+    "EventVLA Where Actions Meet the World.md",
+    "AstraBrain-Agent Real-Time Agentic Robotics for Concurrent Human Interaction and.md",
+    "Refusal Does Not Reliably Generalize When Models Are Embodied.md",
+    "TacFRS Plug-in Flow Reversal for High-Frequency Tactile Revision of VLA Models.md",
+    "ExecWorld Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedb.md",
+    "Robot Design-and-Use Agent Towards Autonomous Embodied Morphology-Control Co-Des.md",
+    "ATHENA A Task-agnostic Harness for Embodied Navigation Agents.md",
+    "DiPA-WM Diffusion Policy Adaptation with Continual World Modeling.md",
+    "SeedPolicy Horizon Scaling via Self-Evolving Diffusion Policy for Robot Manipula.md",
+    "Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis.md",
+    "LLMs are General Asynchronous Agents.md",
+    "Etak General Embodied Navigation with Evolving Associative Memory and Agentic Ha.md",
+    "CrossMemVLA Anchor-Event Memory Coupling for Vision-Language-Action Models.md",
+    "Executable but Not Composable Diagnosing Compositional Generalization Failures i.md",
+    "STAGE-WAM Hierarchical Generative Replay for Continual Robot Learning with World.md",
+    "DexPrism Decoupling Demonstration Futures into Latent Anticipation and Flow Corr.md",
+    "UniHand2Rob Contact-Guided Cross-Morphology Latent Space for Unified Hand-to-Rob.md",
+    "REPEAT A Real-World Evaluation Platform for Extensive Autonomous Trials.md"
+  ],
+  "published_item_count": 24
+}
