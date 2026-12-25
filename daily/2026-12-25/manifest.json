@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-25",
+  "source_digest": "30_Updates/2026-12-25 AI Embodied Intelligence Update.md",
+  "published_items": [
+    "Scaling Reinforcement Learning in World Models for Generalist Embodied Agents.md",
+    "DexWLA Scaling Embodied Foundation Models for Agentic Dexterous Manipulation.md",
+    "dVLA Diffusion Vision-Language-Action Model with Multimodal Chain-of-Thought.md",
+    "Selection, Not Compression Adaptive Context Management for Embodied Agents in Lo.md",
+    "WorldOlympiad Can Your World Model Survive a Triathlon.md",
+    "StateVLA Persistent 3D State Learning for Geometry-Grounded Vision-Language-Acti.md",
+    "PF-RL Progress Field Reinforcement Learning via Goal-Conditioned Value Geometry.md",
+    "Litchi A Multiscale Agentic Simulator for Physical AI.md",
+    "Predicting What Matters Calibrated Action Risk for Accepting Latent Forecasts in.md",
+    "VLA-JEPA Enhancing Vision-Language-Action Model with Latent World Model.md",
+    "RUA-Arena Benchmarking Recursive Self-Improvement for Robot-Use Agents.md",
+    "OmniSAT Compact Action Token, Faster Auto Regression.md",
+    "LLaVA-OneVision-2.5 Towards Codec-Native Full-Frame-Rate Streaming Intelligence.md",
+    "Agent-Guided Reinforcement Learning for Robot Policy Improvement.md",
+    "Zeva In-Context Causal Learning for Generalizable Embodied Manipulation.md",
+    "F4R Failure-Driven Recognition, Reconstruction, Refinement, and Redeployment for.md",
+    "Improving Generalist Policies via Contrastive Flow at Test-Time.md",
+    "Mira-Action Canonical Visual Action Maps for Robotic World Models.md",
+    "Knowing When to Stop Risk-Controlled Internal Stopping for Vision-Language-Actio.md",
+    "AirGroundBench How Well Do Multimodal Large Language Models Perceive, Align, Rea.md",
+    "LocoMan A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipul.md",
+    "Pelican-Sim 2.0 A Unified World Model Simulator for Open-World Embodied Interact.md",
+    "Speak, Plan, Switch A Benchmark and Interactive Agent Harness for Acting on Evol.md",
+    "Not Your Average Joe Role-Guided Robot Acclimation at Deployment.md"
+  ],
+  "published_item_count": 24
+}
