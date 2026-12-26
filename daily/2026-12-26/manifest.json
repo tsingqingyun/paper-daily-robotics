@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-26",
+  "source_digest": "30_Updates/2026-12-26 AI Embodied Intelligence Update.md",
+  "published_items": [
+    "MuseVLA Adaptive Multimodal Sensing for Robotic Manipulation.md",
+    "SplatWorlds Scaling Visual Environment Diversity with 3D Gaussian Splatting Worl.md",
+    "GRAM Geometric Relational Action Model for Robotic Manipulation.md",
+    "ORIGIN-0 Embracing Action-Centric Physical AI Pretraining.md",
+    "Spatial Coding First Exam Evaluating Native Spatial Coding of VLMs in Metric Spa.md",
+    "MoRA-World A World Robots Can Practice In.md",
+    "AWKN-Mark A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with.md",
+    "DFM-VLA Iterative Action Refinement for Robot Manipulation via Discrete Flow Mat.md",
+    "Lift3D-VLA Lifting VLA Models to 3D Geometry and Dynamics-Aware Manipulation.md",
+    "WAM Beats VLA on Most Tasks in a Controlled Comparison.md",
+    "Generalizable VLA Finetuning via Representation Anchoring and Language-Action Al.md",
+    "From Parts to Sim Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets.md",
+    "Rethinking Scene Graphs in the Foundation Model Era From Visual Relations to Wor.md",
+    "Blink Efficient Egocentric Video Labeling for Robot Foundation Models.md",
+    "Semi-Supervised Inverse Dynamics Models Labeling Human Videos with Robot Actions.md",
+    "QuickGameBench Benchmarking AI Systems That See, Think, and Act in Realtime.md",
+    "Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Correc.md",
+    "HumanoidVLN A Physics-Grounded Simulator and Benchmark for Vision-Language Navig.md",
+    "AffordanceWAM Affordance-Aware Joint World-Action Modeling for Robot Manipulatio.md",
+    "InpaintTrace An Object-Level Benchmark for Inpainting Localization Across Time.md",
+    "Driving-OPD Learning Complementary Driving Experts with Reward Variance-Aware RL.md",
+    "DreamTamer From Lucky Samples to Reliable Futures in Action Conditioned World Mo.md",
+    "RoboStressBench Benchmarking VLM Robustness to Physical Visual Stress in Embodie.md",
+    "MDMR-Bench A Multi-Dimensional Benchmark for Multi-Reference Image Generation.md"
+  ],
+  "published_item_count": 24
+}
